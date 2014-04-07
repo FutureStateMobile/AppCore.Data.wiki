@@ -1,6 +1,10 @@
 Migrations are a key point of your application. With that in mind we've created a way to run a migration cross platform.
 
-Here's an example of how to create a Users table, Roles table, and a Join.
+Here's an example of how to create
+
+  - Users table
+  - Roles table
+  - Join table.
 
         public MyMigrationConstructor(IDbProvider dbProvider)
         {
