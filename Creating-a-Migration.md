@@ -6,6 +6,8 @@ Here's an example of how to create
   - Roles table
   - Join table
 
+<!-- language: lang-csharp -->
+
         public MyMigrationConstructor(IDbProvider dbProvider)
         {
             DbProvider = dbProvider;
