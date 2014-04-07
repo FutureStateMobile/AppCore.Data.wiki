@@ -4,7 +4,7 @@ Here's an example of how to create
 
   - Users table
   - Roles table
-  - Join table.
+  - Join table
 
         public MyMigrationConstructor(IDbProvider dbProvider)
         {
