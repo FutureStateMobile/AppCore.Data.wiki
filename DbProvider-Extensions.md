@@ -11,7 +11,7 @@ The core PCL library [FutureState.AppCore.Data](https://github.com/FutureStateMo
             Courses = new List<CourseModel> { englishCourse },
         };
 
-    DbProvider.Create( jill );
+    _dbProvider.Create( jill );
 
 **Read**
 
