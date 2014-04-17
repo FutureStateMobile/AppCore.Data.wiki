@@ -1,6 +1,21 @@
 Migrations are a key point of your application. With that in mind we've created a way to run a migration cross platform.
 
-Here's an example of how to create a Migration
+To create a table
+
+    var migration = new DbMigration(DbProvider.Dialect);
+    var database = new Database(DbProvider.DatabaseName, DbProvider.Dialect);
+    var studentTable = database.AddTable("Students");
+
+To add fields
+
+    studentTable.AddColumn( "Id", typeof( Guid ) ).PrimaryKey().NotNullable();
+    studentTable.AddColumn( "FirstName", typeof( string ), 100 );
+
+And then generate the DDL
+
+    DbProvider.ExecuteNonQuery(migration.GenerateDDL(database));
+
+Here's a complete example of how to create a Migration
 
 <!-- language: lang-csharp -->
 
