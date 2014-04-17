@@ -3,10 +3,6 @@ Migrations are a key point of your application. With that in mind we've created 
 Here's an example of how to create a Migration
 
 <!-- language: lang-csharp -->
-using System;
-using System.Collections.Generic;
-using FutureState.AppCore.Data.Tests.Helpers.Fixtures;
-using FutureState.AppCore.Data.Tests.Helpers.Models;
 
     using System;
     using System.Collections.Generic;
