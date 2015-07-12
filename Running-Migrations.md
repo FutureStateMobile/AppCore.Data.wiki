@@ -17,7 +17,8 @@ Here's a complete example of how we register the DbProvider
 
 **Platform Specific - IDbProvider Registration**
 
-    // SQLIte
+SQLite
+
     // Inside the the platform specific code
     //    AppDelegate (iOS)
     //    MainActivity (Android)
@@ -33,8 +34,9 @@ Here's a complete example of how we register the DbProvider
                         })
                     })
                     .As<IDbProvider>();
-             
-    // SQL Server
+
+SQL Server
+
     var dbConnection = ConfigurationManager.ConnectionStrings["databaseConnection"];
     var databaseName = ConfigurationManager.AppSettings["databaseName"];
 
