@@ -1,4 +1,4 @@
-Running your migrations are quite easy. Just get all of your migration out of your IoC container c
+Running your migrations are quite easy. Just get all of your migration out of your IoC container (in order).
 
     var migrations = _container.Resolve<IEnumerable<IMigration>>()
                                .OrderBy(x => typeof (IMigration).Name)
@@ -12,9 +12,6 @@ Create a new `MigrationRunner`, passing in the `DbProvider` being used.
  
      migrationRunner.RunAll(SystemRole.Client, migrations);
     
-
-You'll probably want to use an IoC container to resolve your IDbProvider. For example, we use [MvvmCross](https://github.com/MvvmCross/MvvmCross/) in our mobile apps, so in each specific app we register the DbProvider in the Mvx IoC Container.
-
 Here's a complete example of how we register the DbProvider  
 *note: Registering your Migrations is straight forward, just register them the way you register everything else, and do it in the PCL* 
 
