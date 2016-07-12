@@ -20,7 +20,7 @@ Here's a complete example of how to create a Migration
 
     public class Migration001 : AppCoreMigration
     {
-        public Migration002():base(1)
+        public Migration001():base(1)
         {
             Migration[MigrationPoint.Migrate] = (database, dbProvider) =>
             {
