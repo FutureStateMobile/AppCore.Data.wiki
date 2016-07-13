@@ -2,7 +2,7 @@ Migrations are a key point of your application. With that in mind we've created 
 
 To create a table
 
-    Migration[MigrationPoint.Migrate] = (database, dbProvider) =>
+    Migration[MigrationStep.Migrate] = (database, dbProvider) =>
     {
         var studentTable = database.AddTable("Students");
     }
@@ -22,7 +22,7 @@ Here's a complete example of how to create a Migration
     {
         public Migration001():base(1)
         {
-            Migration[MigrationPoint.Migrate] = (database, dbProvider) =>
+            Migration[MigrationStep.Migrate] = (database, dbProvider) =>
             {
                 var gooseTable = database.AddTable("Geese");
                 gooseTable.AddColumn("Id", typeof(Guid)).PrimaryKey().NotNullable();
