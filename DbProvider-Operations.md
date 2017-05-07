@@ -1,4 +1,4 @@
-The core PCL library [FutureState.AppCore.Data](https://github.com/FutureStateMobile/AppCore.Data/tree/master/FutureState.AppCore.Data) contains some extension methods for basic CRUD operations.
+The core PCL library [FutureState.AppCore.Data](https://github.com/FutureStateMobile/AppCore.Data/tree/master/FutureState.AppCore.Data) contains some methods for basic CRUD operations.
 
 **Create**
 
